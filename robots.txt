@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ssavengers123-bot.github.io/oraeolab-us/sitemap.xml
